@@ -9,11 +9,11 @@ Imputation: KNN(k=8, 1/(d+1)) on mean formation surface, excluding same-well poi
 CV-honest; at inference the cloud is all train wells). Formation surfaces are TRAIN-only but
 globally consistent, so imputing from neighbors at this well's X,Y is test-legal.
 
-    uv run python -u _cache_spatial.py
+    uv run python -u tools/_cache_spatial.py
 """
 from __future__ import annotations
 import os, sys, time
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import numpy as np
 from pathlib import Path
 from scipy.spatial import cKDTree

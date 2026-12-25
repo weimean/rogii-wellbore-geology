@@ -4,6 +4,7 @@
      TVT path) at hw=8/15/25 (how trustworthy the alignment is locally)
 Saves /tmp/rogii_frontier.npz. Live progress."""
 import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import numpy as np
 from pathlib import Path
 from scipy.ndimage import gaussian_filter1d

@@ -7,10 +7,11 @@ Per well (broadcast to its eval rows):
   geo_hmm_off   : median TVT of the formation the HMM-aligned eval TVT lands in, minus last
                   (uses hmm_pred, test-available; a GR-driven eval-formation estimate).
   geo_last_med  : that formation's median TVT (absolute level reference).
-Saves /tmp/rogii_geology.npz. Run:  uv run python -u _cache_geology.py
+Saves /tmp/rogii_geology.npz. Run:  uv run python -u tools/_cache_geology.py
 """
 from __future__ import annotations
 import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import numpy as np
 from pathlib import Path
 from src.data import load_split, TARGET_INPUT

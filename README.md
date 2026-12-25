@@ -132,7 +132,7 @@ ffill 15.91 ──▶ level regression 15.33 ──▶ HMM fusion 14.24 ──�
      │
      │  studied the top public solutions — adopted two honest levers
      ▼
-  + U=TVT+Z projection 10.57 ──▶ + spatial-dip particle filter 10.42  ◀── FINAL
+  + U=TVT+Z projection 10.57 ──▶ + spatial-dip particle filter 10.42  ◀── BEST PUBLIC
 ```
 
 - **False ceiling #1 (feature-poverty).** I repeatedly concluded "13.5 is input-limited" from testing
@@ -211,8 +211,8 @@ on "leak."**
 ```
 src/            data.py · features.py · validation.py · model.py · submit.py   (the pipeline)
 kernel/         self-contained Kaggle submission script + metadata             (what actually runs)
-tools/          validation probes & experiment harnesses (one per hypothesis)
-_cache_*.py     feature-cache builders for the local experiment rig
+tools/          validation probes & experiment harnesses (one per hypothesis),
+                plus _cache_*.py feature-cache builders for the local experiment rig
 notes/
   CONCLUSION.md       durable final record: recipe, full lever ledger, principles
   approaches/NN-*.md  per-lever narrative: idea → validation → verdict (00–28)

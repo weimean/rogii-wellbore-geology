@@ -3,14 +3,14 @@
 
 This was previously built ad-hoc and was LOST when /tmp was wiped (notes/27). Now scripted so the
 local probe rig is reproducible. Requires the base caches first:
-    uv run python -u _cache_base.py && uv run python -u _cache_frontier.py \
-      && uv run python -u _cache_richfeat.py && uv run python -u _cache_formation.py
-    uv run python -u _cache_meta_oof.py            # ~1h (grouped 5-fold OOF of LGB+Cat+MLP)
+    uv run python -u tools/_cache_base.py && uv run python -u tools/_cache_frontier.py \
+      && uv run python -u tools/_cache_richfeat.py && uv run python -u tools/_cache_formation.py
+    uv run python -u tools/_cache_meta_oof.py            # ~1h (grouped 5-fold OOF of LGB+Cat+MLP)
 """
 from __future__ import annotations
 import os, sys, time
 import numpy as np
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from sklearn.model_selection import GroupKFold
 from sklearn.preprocessing import StandardScaler
 from sklearn.neural_network import MLPRegressor

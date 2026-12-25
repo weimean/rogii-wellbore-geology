@@ -3,10 +3,11 @@
 training rows for the GBM to improve generalization to new wells. Saves /tmp/rogii_augment.npz
 with X_aug, y_aug, g_aug (well id, so we can drop a well's augmented rows when it's in the val fold).
 
-    uv run python -u _cache_augment.py
+    uv run python -u tools/_cache_augment.py
 """
 from __future__ import annotations
 import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import numpy as np
 from pathlib import Path
 from src.data import load_split, TARGET_INPUT, Well

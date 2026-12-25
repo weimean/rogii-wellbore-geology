@@ -3,10 +3,11 @@ give hgr - tw_gr(HMM+off) at only 11 hand-picked offsets; here we give the FINE 
 the HMM path) so a from-scratch sequence model can learn its OWN reduction, plus the raw typewell reference
 curve at those offsets (so it can learn calibration) and raw multi-scale horizontal GR. Aligned to
 rogii_feats.npz rows. Saves rogii_rawgr.npz.
-    uv run python -u _cache_rawgr.py
+    uv run python -u tools/_cache_rawgr.py
 """
 from __future__ import annotations
 import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import numpy as np, pandas as pd
 from pathlib import Path
 from scipy.ndimage import gaussian_filter1d
