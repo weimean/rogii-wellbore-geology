@@ -5,10 +5,11 @@ this uses the full (X,Y,Z) tangent-vector dogleg.
 
 Per eval row: dls (3D dogleg angle/step), rolling sum at 31/151 (local/broad steering),
 rolling std at 51, and cumulative dogleg from the PS point (total eval-zone steering).
-Saves /tmp/rogii_tort3d.npz. Run: uv run python -u _cache_tort3d.py
+Saves /tmp/rogii_tort3d.npz. Run: uv run python -u tools/_cache_tort3d.py
 """
 from __future__ import annotations
 import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import numpy as np
 import pandas as pd
 from pathlib import Path

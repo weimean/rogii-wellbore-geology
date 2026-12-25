@@ -6,10 +6,11 @@
 Every column comes out of one _stack_features call per well (HMM + PF each run once,
 which dominates the ~10 min runtime). None of the cached columns depend on the anchor,
 so we pass a zero anchor_override and extract columns by their STACK_FEATS index.
-Live progress. Run foreground:  uv run python -u _cache_base.py
+Live progress. Run foreground:  uv run python -u tools/_cache_base.py
 """
 from __future__ import annotations
 import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import numpy as np
 from pathlib import Path
 from src.data import load_split, TARGET_INPUT

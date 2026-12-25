@@ -3,10 +3,11 @@
     PF (tdpf), HMM (tdhmm) -- the key novel family (a GR-match profile around each predictor).
   - finer multi-scale GR roll mean/std (grm/grs @5/21/51/101), lag/lead (glag/glead @1/5/15/30),
     gr_d1/d2/env/nrg, gr_vs_tw_anc.
-Saves /tmp/rogii_rich.npz. Run: uv run python -u _cache_richfeat.py
+Saves /tmp/rogii_rich.npz. Run: uv run python -u tools/_cache_richfeat.py
 """
 from __future__ import annotations
 import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import numpy as np, pandas as pd
 from pathlib import Path
 from scipy.ndimage import gaussian_filter1d

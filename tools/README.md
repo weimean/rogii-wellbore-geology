@@ -33,7 +33,7 @@ Competitor / leaderboard:
 - **spatial_tops.py** — 7.016's spatial-tops idea: oracle 0.007, imputed 51 (unrecoverable).
 - **leak_test.py** — proved public LB ≠ the 3 leaked example wells.
 
-## Cache builders (root)
+## Cache builders
 - **_cache_base.py** → `/tmp/rogii_feats.npz` + `rogii_pf.npz` (HMM/PF posteriors, ~8 min).
 - **_cache_frontier.py** → `/tmp/rogii_frontier.npz` (GR envelope group B).
 - **_cache_geology.py** → `/tmp/rogii_geology.npz` (geology feats; reverted feature).

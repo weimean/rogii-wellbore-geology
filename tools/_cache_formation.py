@@ -4,11 +4,11 @@
 Per eval row emits: tvtF_{6} (b_full), tvtFw_{6} (b_wls), tvtF50_{6} (b_late), tvt_dense, plane_knn_d,
 dense_dist, dense_std  -> 22 features. Self-excluded (LOWO). Reference from train wells only.
 
-    uv run python -u _cache_formation.py
+    uv run python -u tools/_cache_formation.py
 """
 from __future__ import annotations
 import os, sys, time
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import numpy as np, pandas as pd
 from pathlib import Path
 from scipy.spatial import cKDTree
